@@ -2,25 +2,430 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Welcome!</title>
+    <title>Pranob Kanti Nath — Platform &amp; DevOps Engineer</title>
+    <meta
+      name="description"
+      content="Pranob Kanti Nath, Platform & DevOps Engineer based in Tallinn, Estonia. Kubernetes, Terraform, CI/CD and cloud-native observability."
+    />
+    <meta property="og:title" content="Pranob Kanti Nath — Platform & DevOps Engineer" />
+    <meta
+      property="og:description"
+      content="Kubernetes, Terraform, CI/CD and cloud-native observability. Local-first, production-style labs on GitHub."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pranob0x02.github.io/" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap"
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23e5484d'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%230b0e14' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="app.css" />
   </head>
   <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="nav-logo" href="#top">Pranob<span>.</span></a>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#stack">Stack</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="nav-github"
+            href="https://github.com/pranob0x02"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub profile"
+          >
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
     <section id="hero">
-      <div class="hero container">
-        <div>
-          <h1>Hi there, <span></span></h1>
-          <h1>My name is <span></span></h1>
-          <h1>Pranob <span></span></h1>
-          <a href="#" type="button" class="portfolio">Portfolio</a>
+      <div class="container">
+        <p class="hero-eyebrow">Tallinn, Estonia</p>
+        <h1>Pranob Kanti Nath</h1>
+        <h2>Platform &amp; DevOps Engineer</h2>
+        <p class="hero-text">
+          I build and operate cloud-native platforms — Kubernetes, Terraform, CI/CD and
+          observability — and turn them into local-first, production-style labs that anyone
+          can reproduce.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/pranob0x02"
+            target="_blank"
+            rel="noopener"
+            >GitHub Profile</a
+          >
+        </div>
+        <ul class="hero-meta">
+          <li>32 public repositories</li>
+          <li>Infrastructure as Code</li>
+          <li>Cloud-native observability</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a Platform &amp; DevOps Engineer at
+              <a href="https://www.tickmill.com" target="_blank" rel="noopener">Tickmill</a>,
+              based in Tallinn, Estonia. My day-to-day revolves around Kubernetes, Terraform and
+              Terragrunt, CI/CD pipelines and cloud-native observability.
+            </p>
+            <p>
+              On GitHub I publish open, reproducible infrastructure labs — CDC pipelines,
+              eBPF-powered zero-sidecar observability, self-hosted Actions runners — so that
+              every moving part is explained, not hidden. I started with Python, Java and web
+              projects and grew into platform engineering one broken cluster at a time.
+            </p>
+          </div>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-label">Location</span>
+              <span class="fact-value">Tallinn, Estonia</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Company</span>
+              <span class="fact-value">Tickmill Services OÜ</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Focus</span>
+              <span class="fact-value">Kubernetes · Terraform · Observability</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Open source</span>
+              <span class="fact-value">32 repos, everything public</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">
+          A few of the labs and platforms I've built. The rest lives on my
+          <a href="https://github.com/pranob0x02?tab=repositories" target="_blank" rel="noopener"
+            >GitHub</a
+          >.
+        </p>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-head">
+              <h3>cdc_observability_platform</h3>
+              <span class="card-lang">Terraform · Kubernetes</span>
+            </div>
+            <p>
+              Cloud-native real-time Change Data Capture and SRE observability platform. Streams
+              PostgreSQL mutations through Debezium into Redpanda, with Prometheus, Grafana,
+              Loki, OpenTelemetry, SLO burn-rate alerting, and a Spark + Iceberg lakehouse on
+              MinIO.
+            </p>
+            <div class="card-tags">
+              <span>CDC</span><span>Debezium</span><span>Kafka</span><span>Grafana</span
+              ><span>Iceberg</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/cdc_observability_platform"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-otel-observability-lab</h3>
+              <span class="card-lang">Terragrunt · eBPF</span>
+            </div>
+            <p>
+              Production-style, zero-sidecar Kubernetes observability platform: Grafana Beyla
+              eBPF auto-instrumentation, Alloy log shipping, LGTM backends with Prometheus,
+              zero-trust Vault-backed secrets, running a real 11-microservice demo workload.
+            </p>
+            <div class="card-tags">
+              <span>OpenTelemetry</span><span>Beyla</span><span>Tempo</span><span>Loki</span
+              ><span>Vault</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/k8s-otel-observability-lab"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-arc-runner-lab</h3>
+              <span class="card-lang">Helm · GitHub Actions</span>
+            </div>
+            <p>
+              Hands-on lab for GitHub Actions self-hosted runners on Kubernetes using Actions
+              Runner Controller (ARC): controller, listener pods and ephemeral runner sets,
+              scale-to-zero, everything visible before hiding it behind Terraform.
+            </p>
+            <div class="card-tags">
+              <span>GitHub Actions</span><span>ARC</span><span>Helm</span><span>CI/CD</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/k8s-arc-runner-lab"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-dojo</h3>
+              <span class="card-lang">Course · Makefile</span>
+            </div>
+            <p>
+              "The Kubernetes Kingdom" — a complete hands-on Kubernetes course that explains
+              every object from Pods to NetworkPolicy with stories, then backs each one with
+              real <code>kubectl</code> on a real cluster. Learn by building, breaking and
+              fixing.
+            </p>
+            <div class="card-tags">
+              <span>Kubernetes</span><span>kubectl</span><span>RBAC</span><span>Education</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/k8s-dojo"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>kafka-connect-sqs-source-connector</h3>
+              <span class="card-lang">Java · Kafka Connect</span>
+            </div>
+            <p>
+              Production-ready Kafka Connect source connector streaming AWS SQS messages into
+              Kafka: schema registry support, claim-check via S3, multi-queue and FIFO support,
+              retries with backoff and dead-letter handling.
+            </p>
+            <div class="card-tags">
+              <span>Kafka</span><span>AWS SQS</span><span>Avro</span><span>DLQ</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/kafka-connect-sqs-source-connector"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>agentcore-test</h3>
+              <span class="card-lang">Terraform · AWS Bedrock</span>
+            </div>
+            <p>
+              Test stack proving an agent can run on Amazon Bedrock AgentCore Runtime, managed
+              end-to-end with Terraform and Terragrunt: ECR with immutable tags, least-privilege
+              IAM roles and ARM64 agent images.
+            </p>
+            <div class="card-tags">
+              <span>AWS</span><span>Bedrock</span><span>ECR</span><span>IAM</span>
+            </div>
+            <a
+              class="card-link"
+              href="https://github.com/pranob0x02/agentcore-test"
+              target="_blank"
+              rel="noopener"
+              >View repository</a
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="container">
+        <h2 class="section-title">Stack</h2>
+        <div class="stack-groups">
+          <div class="stack-group">
+            <h3>Platform &amp; IaC</h3>
+            <ul class="chips">
+              <li>Kubernetes</li>
+              <li>Terraform</li>
+              <li>Terragrunt</li>
+              <li>Helm</li>
+              <li>Docker</li>
+              <li>AWS</li>
+              <li>GitHub Actions</li>
+              <li>Bash</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Observability</h3>
+            <ul class="chips">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Loki</li>
+              <li>Tempo</li>
+              <li>OpenTelemetry</li>
+              <li>eBPF (Beyla)</li>
+              <li>HashiCorp Vault</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Data &amp; Streaming</h3>
+            <ul class="chips">
+              <li>Kafka</li>
+              <li>Kafka Connect</li>
+              <li>Redpanda</li>
+              <li>Debezium</li>
+              <li>PostgreSQL</li>
+              <li>Spark</li>
+              <li>Iceberg</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Languages</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>Java</li>
+              <li>Go</li>
+              <li>SQL</li>
+              <li>HTML &amp; CSS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning">
+      <div class="container">
+        <h2 class="section-title">Learning &amp; Experiments</h2>
+        <p class="section-sub">
+          The path here — from first Python scripts to DevOps projects and platforms.
+        </p>
+        <div class="learning-grid">
+          <a
+            href="https://github.com/pranob0x02/kubernetesPractice"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>kubernetesPractice</strong>
+            <span>Kubernetes practice environments as IaC</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/devsecops-demo_practise"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>devsecops-demo_practise</strong>
+            <span>DevSecOps on a demo tic-tac-toe app</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/devopshydclub_vprofile-project"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>vprofile-project</strong>
+            <span>End-to-end DevOps on a Java web stack</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/Birthday_wisher"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>Birthday_wisher</strong>
+            <span>Automated birthday emails with Python</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/openCV_practise"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>openCV_practise</strong>
+            <span>Computer vision experiments</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/Python_DataStructures_and_Algorithms"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>Data Structures &amp; Algorithms</strong>
+            <span>Python implementations and notes</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/JavaPractice"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>JavaPractice</strong>
+            <span>Java fundamentals and exercises</span>
+          </a>
+          <a
+            href="https://github.com/pranob0x02/Alexa_v01"
+            target="_blank"
+            rel="noopener"
+            class="learning-item"
+          >
+            <strong>Alexa_v01</strong>
+            <span>Voice assistant experiments with Python</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="container">
+        <h2 class="section-title">Get in touch</h2>
+        <p>
+          The best way to reach me is through GitHub — issues, discussions or a plain old
+          mention. I'm usually building something there.
+        </p>
+        <a
+          class="btn btn-primary"
+          href="https://github.com/pranob0x02"
+          target="_blank"
+          rel="noopener"
+          >github.com/pranob0x02</a
+        >
+        <p class="footer-note">
+          © 2026 Pranob Kanti Nath · Built with plain HTML &amp; CSS, hosted on GitHub Pages.
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
