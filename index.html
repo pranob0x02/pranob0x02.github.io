@@ -2,25 +2,513 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Welcome!</title>
+    <title>Pranob Kanti Nath — DevOps Engineer</title>
+    <meta
+      name="description"
+      content="Pranob Kanti Nath, DevOps Engineer based in Tallinn, Estonia. AWS, Kubernetes, CI/CD automation, Kafka/Debezium streaming and Terraform infrastructure-as-code."
+    />
+    <meta property="og:title" content="Pranob Kanti Nath — DevOps Engineer" />
+    <meta
+      property="og:description"
+      content="Kubernetes, Terraform, CI/CD and cloud-native observability. Local-first, production-style labs on GitHub."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pranob0x02.github.io/" />
+    <meta property="og:image" content="https://pranob0x02.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Pranob Kanti Nath — DevOps Engineer" />
+    <meta property="og:site_name" content="Pranob Kanti Nath" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pranob Kanti Nath — DevOps Engineer" />
+    <meta
+      name="twitter:description"
+      content="AWS, Kubernetes and CI/CD automation. Kafka/Debezium streaming pipelines and Terraform infrastructure-as-code."
+    />
+    <meta name="twitter:image" content="https://pranob0x02.github.io/og.png" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap"
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23e5484d'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%230b0e14' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="app.css" />
   </head>
   <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <a class="nav-logo" href="#top">Pranob<span>.</span></a>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#stack">Stack</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="nav-icon"
+            href="https://www.linkedin.com/in/pranobkantinath/"
+            target="_blank"
+            rel="me noopener"
+            aria-label="LinkedIn profile"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0z"
+              />
+            </svg>
+          </a>
+          <a
+            class="nav-icon"
+            href="https://github.com/pranob0x02"
+            target="_blank"
+            rel="me noopener"
+            aria-label="GitHub profile"
+          >
+            <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
     <section id="hero">
-      <div class="hero container">
-        <div>
-          <h1>Hi there, <span></span></h1>
-          <h1>My name is <span></span></h1>
-          <h1>Pranob <span></span></h1>
-          <a href="#" type="button" class="portfolio">Portfolio</a>
+      <div class="container">
+        <p class="hero-eyebrow">Tallinn, Estonia</p>
+        <h1>Pranob Kanti Nath</h1>
+        <h2>DevOps Engineer — AWS · Kubernetes · CI/CD</h2>
+        <p class="hero-text">
+          I run the CI/CD platform, build Kafka/Debezium streaming pipelines and internal
+          tooling, using Terraform for infrastructure-as-code. My focus is reliability, security
+          and cost efficiency.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a
+            class="btn btn-ghost"
+            href="https://www.linkedin.com/in/pranobkantinath/"
+            target="_blank"
+            rel="me noopener"
+            >LinkedIn</a
+          >
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/pranob0x02"
+            target="_blank"
+            rel="me noopener"
+            >GitHub Profile</a
+          >
+        </div>
+        <ul class="hero-meta">
+          <li>AWS · Kubernetes · Terraform</li>
+          <li>Kafka &amp; Debezium CDC</li>
+          <li>CI/CD</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a DevOps Engineer at
+              <a href="https://www.tickmill.com" target="_blank" rel="noopener">Tickmill</a>,
+              based in Tallinn, Estonia. I specialize in AWS, Kubernetes and CI/CD automation,
+              and I take ownership of what I build so teams can use it with confidence.
+            </p>
+            <p>
+              At work I run the CI/CD platform, Kafka/Debezium streaming pipelines and build
+              internal developer tooling — all Terraform, all reproducible — while actively
+              shaping the roadmap for a multi-region EKS setup. On GitHub I publish the labs
+              behind that work: CDC pipelines, eBPF zero-sidecar observability, self-hosted
+              Actions runners and hands-on Kubernetes courses.
+            </p>
+          </div>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-label">Location</span>
+              <span class="fact-value">Tallinn, Estonia</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Company</span>
+              <span class="fact-value">Tickmill Services OÜ</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Focus</span>
+              <span class="fact-value">AWS ·  Kubernetes · Terraform · CI/CD · Kafka</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">LinkedIn</span>
+              <span class="fact-value"
+                ><a
+                  href="https://www.linkedin.com/in/pranobkantinath/"
+                  target="_blank"
+                  rel="me noopener"
+                  >linkedin.com/in/pranobkantinath</a
+                ></span
+              >
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-title">What I do at work</h2>
+        <p class="section-sub">
+          Day-to-day work across cloud, delivery and reliability.
+        </p>
+        <div class="impact-grid">
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+              </svg>
+            </div>
+            <h3>Cloud Infrastructure</h3>
+            <p>
+              Contributed to AWS infrastructure initiatives — EKS, networking, IAM, multi-region
+              — prototyping ideas, running tests and supporting improvements in observability,
+              alerting and security.
+            </p>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>CI/CD Platform</h3>
+            <p>
+              Run the CI/CD platform: designed pipelines, automated delivery and optimized
+              release processes, minimizing manual interventions and ensuring dependable
+              releases.
+            </p>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+            </div>
+            <h3>Internal Tooling</h3>
+            <p>
+              Built a Helm-based HTTP redirect service on Kubernetes with auto-TLS, letting new
+              domains go live through CI/CD with no manual work.
+            </p>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <h3>Data Streaming</h3>
+            <p>
+              Deployed a managed Kafka platform with Debezium CDC for real-time database change
+              capture.
+            </p>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3>Cost Optimization</h3>
+            <p>
+              Helped cut RDS snapshot storage costs with a Lambda-based S3 Glacier archival
+              pipeline, keeping data GDPR-compliant.
+            </p>
+          </article>
+
+          <article class="impact-card">
+            <div class="impact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>Reliability &amp; Incidents</h3>
+            <p>
+              Investigated and resolved critical incidents, using hypothesis testing to pinpoint
+              root cause and uphold high service reliability and availability standards.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-sub">
+          A few of the labs and platforms I've built. The rest lives on my
+          <a href="https://github.com/pranob0x02?tab=repositories" target="_blank" rel="noopener"
+            >GitHub</a
+          >.
+        </p>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-head">
+              <h3>cdc_observability_platform</h3>
+              <span class="card-head-meta">
+                <span class="card-featured">Featured</span>
+                <span class="card-lang">Terraform · Kubernetes</span>
+              </span>
+            </div>
+            <p>
+              Cloud-native real-time Change Data Capture and SRE observability platform. Streams
+              PostgreSQL mutations through Debezium into Redpanda, with Prometheus, Grafana,
+              Loki, OpenTelemetry, SLO burn-rate alerting, and a Spark + Iceberg lakehouse on
+              MinIO.
+            </p>
+            <div class="card-tags">
+              <span>CDC</span><span>Debezium</span><span>Kafka</span><span>Grafana</span
+              ><span>Iceberg</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/cdc_observability_platform"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Nov 2026</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-otel-observability-lab</h3>
+              <span class="card-head-meta">
+                <span class="card-featured">Featured</span>
+                <span class="card-lang">Terragrunt · eBPF</span>
+              </span>
+            </div>
+            <p>
+              Production-style, zero-sidecar Kubernetes observability platform: Grafana Beyla
+              eBPF auto-instrumentation, Alloy log shipping, LGTM backends with Prometheus,
+              zero-trust Vault-backed secrets, running a real 11-microservice demo workload.
+            </p>
+            <div class="card-tags">
+              <span>OpenTelemetry</span><span>Beyla</span><span>Tempo</span><span>Loki</span
+              ><span>Vault</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/k8s-otel-observability-lab"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Dec 2026</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-arc-runner-lab</h3>
+              <span class="card-lang">Helm · GitHub Actions</span>
+            </div>
+            <p>
+              Hands-on lab for GitHub Actions self-hosted runners on Kubernetes using Actions
+              Runner Controller (ARC): controller, listener pods and ephemeral runner sets,
+              scale-to-zero, everything visible before hiding it behind Terraform.
+            </p>
+            <div class="card-tags">
+              <span>GitHub Actions</span><span>ARC</span><span>Helm</span><span>CI/CD</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/k8s-arc-runner-lab"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Dec 2026</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>k8s-dojo</h3>
+              <span class="card-lang">Course · Makefile</span>
+            </div>
+            <p>
+              "The Kubernetes Kingdom" — a complete hands-on Kubernetes course that explains
+              every object from Pods to NetworkPolicy with stories, then backs each one with
+              real <code>kubectl</code> on a real cluster. Learn by building, breaking and
+              fixing.
+            </p>
+            <div class="card-tags">
+              <span>Kubernetes</span><span>kubectl</span><span>RBAC</span><span>Education</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/k8s-dojo"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Dec 2026</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>kafka-connect-sqs-source-connector</h3>
+              <span class="card-lang">Java · Kafka Connect</span>
+            </div>
+            <p>
+              Production-ready Kafka Connect source connector streaming AWS SQS messages into
+              Kafka: schema registry support, claim-check via S3, multi-queue and FIFO support,
+              retries with backoff and dead-letter handling.
+            </p>
+            <div class="card-tags">
+              <span>Kafka</span><span>AWS SQS</span><span>Avro</span><span>DLQ</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/kafka-connect-sqs-source-connector"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Nov 2026</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>agentcore-test</h3>
+              <span class="card-lang">Terraform · AWS Bedrock</span>
+            </div>
+            <p>
+              Test stack proving an agent can run on Amazon Bedrock AgentCore Runtime, managed
+              end-to-end with Terraform and Terragrunt: ECR with immutable tags, least-privilege
+              IAM roles and ARM64 agent images.
+            </p>
+            <div class="card-tags">
+              <span>AWS</span><span>Bedrock</span><span>ECR</span><span>IAM</span>
+            </div>
+            <div class="card-foot">
+              <a
+                class="card-link"
+                href="https://github.com/pranob0x02/agentcore-test"
+                target="_blank"
+                rel="noopener"
+                >View repository</a
+              >
+              <span class="card-updated">Updated Oct 2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="container">
+        <h2 class="section-title">Stack</h2>
+        <p class="section-sub">
+          The tools I reach for daily, and the platforms I've built with them.
+        </p>
+        <div class="stack-groups">
+          <div class="stack-group">
+            <h3>Cloud &amp; Infrastructure</h3>
+            <ul class="chips">
+              <li>AWS (EKS, IAM, Lambda, RDS, S3)</li>
+              <li>Terraform · Terragrunt</li>
+              <li>Kubernetes</li>
+              <li>Helm</li>
+              <li>Docker</li>
+              <li>HashiCorp Vault</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>CI/CD &amp; Automation</h3>
+            <ul class="chips">
+              <li>GitHub Actions</li>
+              <li>Linux</li>
+              <li>Bash</li>
+              <li>Python</li>
+              <li>Puppet</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Data &amp; Streaming</h3>
+            <ul class="chips">
+              <li>Kafka</li>
+              <li>Kafka Connect</li>
+              <li>Debezium CDC</li>
+              <li>PostgreSQL</li>
+              <li>Oracle Database</li>
+              <li>Spark · Iceberg</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <h3>Observability</h3>
+            <ul class="chips">
+              <li>Prometheus</li>
+              <li>Grafana</li>
+              <li>Loki</li>
+              <li>Tempo</li>
+              <li>OpenTelemetry</li>
+              <li>eBPF (Beyla)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div class="container">
+        <h2 class="section-title">Get in touch</h2>
+        <p>
+          The best way to reach me is through LinkedIn or GitHub. I'm usually building
+          something on one of them.
+        </p>
+        <div class="footer-links">
+          <a
+            class="btn btn-primary"
+            href="https://www.linkedin.com/in/pranobkantinath/"
+            target="_blank"
+            rel="me noopener"
+            >linkedin.com/in/pranobkantinath</a
+          >
+          <a
+            class="btn btn-ghost"
+            href="https://github.com/pranob0x02"
+            target="_blank"
+            rel="me noopener"
+            >github.com/pranob0x02</a
+          >
+        </div>
+        <p class="footer-note">
+          © 2026 Pranob Kanti Nath · hosted on GitHub Pages.
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
